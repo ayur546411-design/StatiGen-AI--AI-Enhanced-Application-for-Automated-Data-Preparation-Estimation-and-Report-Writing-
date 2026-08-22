@@ -1,0 +1,6 @@
+Question_ID,Category_ID,Question,Type,Required
+Q001,CAT001,How satisfied are you with our service?,rating,Yes
+Q002,CAT001,Would you recommend us?,yes_no,Yes
+Q003,CAT003,How would you rate the faculty?,rating,Yes
+Q004,CAT008,Is the website easy to navigate?,rating,Yes
+Q005,CAT010,How stressed do you feel?,scale,No
