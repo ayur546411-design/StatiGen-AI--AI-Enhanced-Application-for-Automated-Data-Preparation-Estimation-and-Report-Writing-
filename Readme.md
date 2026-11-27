@@ -2,11 +2,16 @@
 ### AI-Enhanced Application for Automated Data Preparation, Statistical Estimation & Report Generation
 
 <p align="center">
+  <img src="assets/statigen-banner.png" alt="StatiGen AI Banner" width="100%">
+</p>
+
+<p align="center">
   <strong>Transform Raw Survey Data into Meaningful Statistical Insights.</strong>
 </p>
 
 <p align="center">
-  An intelligent platform that automates survey data cleaning, statistical analysis, weighted estimation, AI-powered insights, and professional report generation.
+  An intelligent platform that automates survey data cleaning, statistical analysis,
+  weighted estimation, AI-powered insights, and professional report generation.
 </p>
 
 ---
