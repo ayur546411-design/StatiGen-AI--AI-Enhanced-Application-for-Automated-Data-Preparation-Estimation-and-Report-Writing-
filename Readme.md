@@ -2,7 +2,7 @@
 ### AI-Enhanced Application for Automated Data Preparation, Statistical Estimation & Report Generation
 
 <p align="center">
-  <img src="assets/statigen-banner.png" alt="StatiGen AI Banner" width="100%">
+  <img src="assets/banner.png" alt="StatiGen AI Banner" width="100%">
 </p>
 
 <p align="center">
