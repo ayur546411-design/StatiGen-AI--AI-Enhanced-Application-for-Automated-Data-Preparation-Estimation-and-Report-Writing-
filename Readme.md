@@ -1,327 +1,208 @@
 # 📊 StatiGen AI
+### AI-Enhanced Application for Automated Data Preparation, Statistical Estimation & Report Generation
 
-> AI-Enhanced Application for Automated Data Preparation, Estimation, and Report Writing
+<p align="center">
+  <strong>Transform Raw Survey Data into Meaningful Statistical Insights.</strong>
+</p>
 
-![Banner](./assets/banner.png)
+<p align="center">
+  An intelligent platform that automates survey data cleaning, statistical analysis, weighted estimation, AI-powered insights, and professional report generation.
+</p>
+
+---
 
 ## 🚀 Overview
 
-**StatiGen AI** is an AI-powered platform designed to automate the complete survey data processing workflow. It enables users to upload raw survey datasets, perform intelligent data cleaning, apply survey weights, generate statistical estimates, and create publication-ready reports with minimal manual effort.
+**StatiGen AI** is an AI-powered web application designed to simplify and automate the complete survey data processing workflow.
 
-The platform leverages Artificial Intelligence and statistical methods to improve data quality, ensure methodological consistency, and accelerate report generation for researchers, government organizations, and statistical agencies.
+Government organizations, researchers, and statistical agencies frequently work with large survey datasets that require extensive preprocessing, validation, statistical estimation, and report preparation.
 
----
+StatiGen AI addresses these challenges by providing an integrated platform where users can upload CSV or Excel datasets, automatically clean and validate data, apply survey weights, generate statistical estimates, and produce professional PDF/HTML reports with AI-generated insights.
 
-## ✨ Features
+### ✨ Key Highlights
 
-### 📂 Smart Data Upload
-- Upload CSV and Excel datasets
-- Automatic schema detection
-- Dataset preview
-- Column mapping
-
-### 🧹 AI Data Cleaning
-- Missing value imputation
-- Duplicate detection
-- Outlier detection (IQR, Z-Score)
-- Data type validation
-- Rule-based consistency checks
-
-### ⚖ Survey Weight Application
-- Apply design weights
-- Weighted & unweighted summaries
-- Sampling weight management
-
-### 📈 Statistical Estimation
-- Mean
-- Median
-- Variance
-- Standard Error
-- Confidence Interval
-- Margin of Error
-
-### 🤖 AI Insights
-- Automatic data quality analysis
-- AI-generated observations
-- Trend detection
-- Natural language explanations
-
-### 📄 Automated Report Generation
-- PDF Reports
-- HTML Reports
-- Charts & Visualizations
-- Executive Summary
-- Statistical Tables
-
-### 📊 Interactive Dashboard
-- Dataset Overview
-- Quality Score
-- Statistical Charts
-- Report History
+- 📂 CSV and Excel dataset upload
+- 🤖 AI-powered dataset schema detection
+- 🧹 Automated data cleaning and preprocessing
+- 🔍 Missing value detection and imputation
+- ♻️ Duplicate record detection and removal
+- 📈 Outlier detection and treatment
+- ⚖️ Survey weight application
+- 📊 Weighted and unweighted statistical estimation
+- 🧠 AI-generated insights and interpretations
+- 📉 Interactive dashboards and visualizations
+- 📄 Automated PDF and HTML report generation
 
 ---
 
-# 🏗 System Architecture
+## 🏗️ System Architecture
 
-```
-                CSV / Excel Upload
-                        │
-                        ▼
-          AI Schema Detection Engine
-                        │
-                        ▼
-            AI Data Cleaning Module
-                        │
-                        ▼
-          Survey Weight Calculation
-                        │
-                        ▼
-          Statistical Estimation Engine
-                        │
-                        ▼
-           AI Insight Generation
-                        │
-                        ▼
-       PDF / HTML Report Generation
-                        │
-                        ▼
-                Interactive Dashboard
+The application consists of four major logical modules:
+
+1. **User Module:** Secure authentication, dataset upload, dashboard access, and report downloads.
+2. **AI Processing Module:** Schema detection, data validation, missing value handling, duplicate removal, and outlier detection.
+3. **Statistical Engine:** Survey weighting, descriptive statistics, confidence intervals, and margin of error calculations.
+4. **Report Generator:** AI-generated insights, charts, graphs, and professional PDF/HTML reports.
+
+### 🔄 Workflow
+
+```text
+CSV / Excel Dataset
+        |
+        ▼
+AI Schema Detection
+        |
+        ▼
+AI Data Cleaning
+        |
+        ▼
+Survey Weight Application
+        |
+        ▼
+Statistical Estimation
+        |
+        ▼
+AI Insight Generation
+        |
+        ▼
+PDF / HTML Report
 ```
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Technology Stack
 
-## Frontend
-
-- React.js
-- TypeScript
-- Tailwind CSS
-- Material UI
-- Recharts
-
-## Backend
-
-- FastAPI
-- Python
-
-## AI
-
-- Google Gemini API
-- LangChain
-- PandasAI
-
-## Machine Learning
-
-- Scikit-Learn
-- NumPy
-- Pandas
-
-## Statistics
-
-- SciPy
-- Statsmodels
-
-## Database
-
-- PostgreSQL
-
-## Storage
-
-- MinIO / AWS S3
-
-## Report Generation
-
-- ReportLab
-- WeasyPrint
-- Jinja2
+| Component | Technology |
+|---|---|
+| Frontend | React.js, Tailwind CSS |
+| Backend | FastAPI (Python) |
+| Database | PostgreSQL |
+| AI | Gemini API, PandasAI |
+| Machine Learning | Scikit-learn |
+| Statistics | NumPy, SciPy, Statsmodels |
+| Visualization | Plotly, Recharts |
+| PDF Reports | ReportLab |
+| HTML Reports | WeasyPrint |
 
 ---
 
-# 📁 Project Structure
+## 📌 Core Modules
 
-```
-StatiGen-AI
-│
-├── frontend
-│   ├── src
-│   ├── components
-│   ├── pages
-│   └── assets
-│
-├── backend
-│   ├── api
-│   ├── models
-│   ├── services
-│   ├── statistics
-│   ├── ai
-│   └── utils
-│
-├── datasets
-│
-├── reports
-│
-├── docs
-│
-├── requirements.txt
-│
-└── README.md
-```
+### 1. Dataset Upload
+- Upload CSV and Excel files.
+- Read structured survey datasets.
+- Detect columns and data types.
 
----
+### 2. AI Data Processing
+- Detect missing values.
+- Perform missing value imputation.
+- Identify and remove duplicate records.
+- Detect and treat outliers.
+- Validate dataset structure.
 
-# ⚙ Installation
+### 3. Statistical Analysis
+- Apply survey design weights.
+- Generate weighted and unweighted estimates.
+- Calculate mean, median, and variance.
+- Calculate confidence intervals.
+- Estimate margins of error.
 
-## Clone Repository
+### 4. AI Insight Generator
+- Analyze statistical results.
+- Identify patterns and trends.
+- Generate meaningful interpretations.
+- Provide actionable insights.
 
-```bash
-git clone https://github.com/ayur546411-design/SurveyIQ-AI-enhanced-Application-for-Automated-Data-Preparation-Estimation-and-Report-Writing
-```
+### 5. Interactive Dashboard
+- Visualize statistical results.
+- Display charts and graphs.
+- Present data quality metrics.
+- Help users understand survey outcomes.
 
-```bash
-cd StatiGen-AI
-```
+### 6. Report Generation
+- Generate professional PDF reports.
+- Generate HTML reports.
+- Include statistical tables and visualizations.
+- Integrate AI-generated insights.
 
 ---
 
-## Backend
+## ⚙️ Methodology
 
-```bash
-cd backend
+The system follows a structured survey data processing pipeline:
 
-python -m venv venv
-```
-
-Windows
-
-```bash
-venv\Scripts\activate
-```
-
-Linux / macOS
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Run Backend
-
-```bash
-uvicorn main:app --reload
-```
+1. Dataset Upload
+2. AI-Based Schema Detection
+3. Data Cleaning and Validation
+4. Survey Weight Application
+5. Statistical Estimation
+6. AI Insight Generation
+7. PDF/HTML Report Generation
 
 ---
 
-## Frontend
+## 🎯 Expected Outcomes
 
-```bash
-cd frontend
-
-npm install
-
-npm run dev
-```
-
----
-
-# 📊 Workflow
-
-1. Upload CSV/Excel Dataset
-
-2. AI Detects Dataset Schema
-
-3. Clean Missing Values
-
-4. Detect Outliers
-
-5. Validate Rules
-
-6. Apply Survey Weights
-
-7. Generate Statistical Estimates
-
-8. AI Generates Insights
-
-9. Export PDF / HTML Reports
+- Intelligent survey data preparation.
+- Faster statistical analysis.
+- More consistent data quality.
+- Weighted statistical estimates.
+- Automated professional reports.
+- Interactive data visualization.
+- Reduced manual effort and human errors.
+- AI-assisted decision-making.
 
 ---
 
-# 📈 Future Enhancements
+## 🔮 Future Enhancements
 
-- AI Chat Assistant
-- Auto Survey Questionnaire Validation
-- GIS Mapping
-- Multi-language Reports
-- Real-time Collaboration
-- Role-based Access Control
-- Dashboard Analytics
-- API Integration
+- Natural Language Query Support
+- AI Statistical Chatbot
+- GIS-Based Data Visualization
+- Multilingual Report Generation
 - Cloud Deployment
-- Audit Logs
+- Real-Time Collaboration
+- Integration with Government Survey Systems
 
 ---
 
-# 🎯 Use Cases
+## 🎓 Academic Information
 
-- Government Survey Analysis
-- Census Data Processing
-- Academic Research
-- Healthcare Surveys
-- Education Analytics
-- Social Science Research
-- Market Research
-- Public Policy Evaluation
+**Project:** StatiGen AI – AI-Enhanced Application for Automated Data Preparation, Estimation and Report Writing
 
----
+**Course:** B.Tech Information Technology – 5th Semester
 
-# 🤝 Contributing
+**Institution:** Guru Ghasidas Vishwavidyalaya, Bilaspur, Chhattisgarh
 
-Contributions are welcome!
+**Batch:** 2024–2028
 
-1. Fork the repository
+### 👨‍💻 Project Team
 
-2. Create a new feature branch
+| Name | Roll Number |
+|---|---|
+| Gulshan Kumar | 24036147 |
+| Ayush Kumar | 24036126 |
+| Ayush Raj | 24036130 |
 
-```bash
-git checkout -b feature-name
-```
+**Project Guide:** Dr. Koteswararao C.H.
 
-3. Commit changes
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push
-
-```bash
-git push origin feature-name
-```
-
-5. Open a Pull Request
+**Department:** Information Technology
 
 ---
 
-# 📜 License
+## 📚 References
 
-This project is licensed under the MIT License.
-
----
-
-# 👨‍💻 Author
-
-**Ayush Kumar**
-
-B.Tech Information Technology
-
-Guru Ghasidas Vishwavidyalaya, Bilaspur
+- MoSPI – AI Enhanced Survey Data Processing Problem Statement
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [Scikit-learn Documentation](https://scikit-learn.org/)
+- [Statsmodels Documentation](https://www.statsmodels.org/)
+- [FastAPI Documentation](https://fastapi.tiangolo.com/)
+- [React Documentation](https://react.dev/)
 
 ---
 
-## ⭐ If you like this project, don't forget to star the repository!
+## ⭐ Support
+
+If you find StatiGen AI interesting, consider giving this repository a ⭐ on GitHub.
+
+**StatiGen AI – Making Survey Data Analysis Smarter, Faster, and More Reliable.**
