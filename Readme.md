@@ -175,7 +175,7 @@ StatiGen-AI
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/StatiGen-AI.git
+git clone https://github.com/ayur546411-design/SurveyIQ-AI-enhanced-Application-for-Automated-Data-Preparation-Estimation-and-Report-Writing
 ```
 
 ```bash
